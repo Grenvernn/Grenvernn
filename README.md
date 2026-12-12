@@ -1,30 +1,29 @@
-# 👋 Yo, gue Kiruka!
+# Kiruka
 
-Gue suka bikin aplikasi Android dan bot WhatsApp. Di salah satu proyek gue, lo bisa bikin APK cukup dengan kirim link lewat chat.
+**Pengembang Android · Otomasi WhatsApp**
 
-## Dari link jadi APK
+Saya mengembangkan aplikasi Android dengan Kotlin dan Jetpack Compose. Fokus saya mencakup pemutaran media secara offline dan pengenalan teks langsung di perangkat. Saya juga menggunakan Node.js untuk mengotomatiskan pembuatan APK melalui WhatsApp.
 
-Kirim perintah ini ke [bot Web-to-APK](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp) yang udah lo jalankan sendiri 👇
+## Proyek pilihan
 
-```text
-.web2apk https://example.com | Demo
-```
+### [PureWave](https://github.com/Grenvernn/PureWave)
 
-Botnya bikin aplikasi Flutter yang membuka situs itu di WebView, lalu mengirim file APK balik ke chat WhatsApp lo.
+Pemutar musik dan video untuk koleksi lokal. Pengguna dapat menyusun daftar putar, membaca lirik tersinkron, dan melanjutkan pemutaran dari posisi terakhir. Aplikasi ini bekerja tanpa akun atau izin akses internet.
 
-## Dua proyek Android lainnya
+`Kotlin` `Jetpack Compose` `Media3 / ExoPlayer`
 
-🎮 **[GameTrans](https://github.com/Grenvernn/Translator)**  
-Lagi main JRPG dan bingung baca dialognya? Ketuk tombol melayang buat menerjemahkan teks di layar ke bahasa Indonesia tanpa keluar dari game.
+### [GameTrans](https://github.com/Grenvernn/Translator)
 
-🎧 **[PureWave](https://github.com/Grenvernn/PureWave)**  
-Pemutar musik dan video offline buat koleksi lokal lo. Pilih lagu atau video langsung dari penyimpanan HP, lalu putar tanpa koneksi internet.
+Penerjemah dialog game untuk Android. Dengan satu ketukan pada tombol melayang, pemain dapat membaca terjemahan bahasa Indonesia tanpa meninggalkan permainan. GameTrans mengenali teks di layar langsung pada perangkat.
 
-## Teknologi yang gue pakai
+`Kotlin` `Jetpack Compose` `Google ML Kit` `MediaProjection`
 
-- **Android** · Kotlin, Jetpack Compose, Flutter
-- **Bot WhatsApp** · JavaScript, Node.js, Baileys
+### [Web-to-APK](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp)
+
+Bot WhatsApp yang menerima URL, nama aplikasi, dan ikon opsional. Bot membuat aplikasi Android berbasis Flutter WebView, lalu mengirimkan berkas APK ke percakapan yang sama.
+
+`JavaScript` `Node.js` `Baileys` `Flutter`
 
 ---
 
-[Lihat proyek lain di GitHub gue ↗](https://github.com/Grenvernn?tab=repositories)
+[Lihat semua repositori →](https://github.com/Grenvernn?tab=repositories)
