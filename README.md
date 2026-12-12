@@ -12,11 +12,9 @@ Saya mengembangkan aplikasi Android dengan Kotlin dan Jetpack Compose, dari pemu
 
 ## PureWave
 
-**Pemutar musik dan video offline untuk Android.** PureWave menyatukan koleksi media lokal, daftar putar, dan lirik tersinkron. Pemutaran bisa dilanjutkan dari posisi terakhir, tanpa akun.
+<img align="right" src="https://raw.githubusercontent.com/Grenvernn/PureWave/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="64" height="64" alt="Ikon PureWave">
 
-<a href="https://github.com/Grenvernn/PureWave">
-  <img src="https://raw.githubusercontent.com/Grenvernn/PureWave/main/dist/play-listing/feature-graphic-1024x500.png" width="440" alt="Grafis resmi PureWave dengan logo P berwarna jingga">
-</a>
+**Pemutar musik dan video offline untuk Android.** PureWave menyatukan koleksi media lokal, daftar putar, dan lirik tersinkron. Pemutaran bisa dilanjutkan dari posisi terakhir, tanpa akun.
 
 `Kotlin` · `Jetpack Compose` · `Media3 / ExoPlayer`
 
