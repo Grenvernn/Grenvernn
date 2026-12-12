@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+  <title id="title">Kiruka</title>
+  <desc id="desc">Pengembangan Android dan otomasi WhatsApp</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1226"/>
+      <stop offset="1" stop-color="#20163d"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a5b4fc" stroke-opacity=".1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="960" height="260" rx="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="260" fill="url(#background)"/>
+    <path d="M620 0H960V260H530Z" fill="url(#grid)"/>
+    <path d="M646 260L780 0M686 260L820 0M726 260L860 0M766 260L900 0M806 260L940 0M846 260L980 0" fill="none" stroke="#a78bfa" stroke-opacity=".23" stroke-width="2"/>
+    <path d="M706 260L840 0" fill="none" stroke="url(#accent)" stroke-width="3"/>
+    <rect x="64" y="54" width="44" height="4" rx="2" fill="url(#accent)"/>
+    <text x="60" y="145" fill="#f8faff" font-family="system-ui, sans-serif" font-size="84" font-weight="750">Kiruka</text>
+    <text x="65" y="200" fill="#ddd6fe" font-family="system-ui, sans-serif" font-size="31" font-weight="500">Android · Otomasi WhatsApp</text>
+  </g>
+  <rect x=".5" y=".5" width="959" height="259" rx="21.5" fill="none" stroke="#a78bfa" stroke-opacity=".35"/>
+</svg>
