@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260">
 <rect width="840" height="260" rx="18" fill="#151832"/>
 <g font-family="Arial,sans-serif" fill="#eeeaff" text-anchor="middle">
-<text x="105" y="57" font-size="38" font-weight="bold">45</text>
+<text x="105" y="57" font-size="38" font-weight="bold">46</text>
 <text x="105" y="86" font-size="17">Kontribusi · 30 hari</text>
 <text x="315" y="57" font-size="38" font-weight="bold">7</text>
 <text x="315" y="86" font-size="17">Repo publik</text>
@@ -38,5 +38,5 @@
 <rect x="706" y="202" width="20" height="3" rx="3" fill="#52587c"><title>2026-12-17 · 0</title></rect>
 <rect x="732" y="202" width="20" height="3" rx="3" fill="#52587c"><title>2026-12-18 · 0</title></rect>
 <rect x="758" y="202" width="20" height="3" rx="3" fill="#52587c"><title>2026-12-19 · 0</title></rect>
-<rect x="784" y="179" width="20" height="26" rx="3" fill="#a595ea"><title>2026-12-20 · 5</title></rect>
+<rect x="784" y="174" width="20" height="31" rx="3" fill="#a595ea"><title>2026-12-20 · 6</title></rect>
 <text x="420" y="239" font-size="17">Kontribusi harian · 2026-11-21 – 2026-12-20</text></g></svg>
