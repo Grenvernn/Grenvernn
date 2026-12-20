@@ -1,30 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
-  <title id="title">Kiruka</title>
-  <desc id="desc">Pengembangan Android dan otomasi WhatsApp</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320">
+  <title>Kiruka · Android dan otomasi WhatsApp</title>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#0b1226"/>
-      <stop offset="1" stop-color="#20163d"/>
+    <radialGradient id="sky" cx="76%" cy="66%" r="67%">
+      <stop stop-color="#fc896f"/><stop offset=".23" stop-color="#9f528f"/><stop offset=".5" stop-color="#403576"/><stop offset="1" stop-color="#101431"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff3b8"/><stop offset="1" stop-color="#ff9379"/>
     </linearGradient>
-    <linearGradient id="accent">
-      <stop stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#818cf8"/>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#8f669e"/><stop offset="1" stop-color="#282452"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#a5b4fc" stroke-opacity=".1"/>
-    </pattern>
-    <clipPath id="frame">
-      <rect width="960" height="260" rx="22"/>
-    </clipPath>
+    <clipPath id="crop"><rect width="1080" height="320" rx="24"/></clipPath>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="960" height="260" fill="url(#background)"/>
-    <path d="M620 0H960V260H530Z" fill="url(#grid)"/>
-    <path d="M646 260L780 0M686 260L820 0M726 260L860 0M766 260L900 0M806 260L940 0M846 260L980 0" fill="none" stroke="#a78bfa" stroke-opacity=".23" stroke-width="2"/>
-    <path d="M706 260L840 0" fill="none" stroke="url(#accent)" stroke-width="3"/>
-    <rect x="64" y="54" width="44" height="4" rx="2" fill="url(#accent)"/>
-    <text x="60" y="145" fill="#f8faff" font-family="system-ui, sans-serif" font-size="84" font-weight="750">Kiruka</text>
-    <text x="65" y="200" fill="#ddd6fe" font-family="system-ui, sans-serif" font-size="31" font-weight="500">Android · Otomasi WhatsApp</text>
+  <g clip-path="url(#crop)">
+    <rect width="1080" height="320" fill="url(#sky)"/>
+    <path fill="#e8dcff" d="M530 56l2 9 9 2-9 2-2 9-2-9-9-2 9-2z M974 34l1 6 6 1-6 1-1 6-1-6-6-1 6-1z M441 126l1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/>
+    <path stroke="#e4d9ff" stroke-linecap="round" stroke-width="3" opacity=".7" d="M80 40h0 M292 59h0 M394 32h0 M554 120h0 M602 37h0 M680 82h0 M762 33h0 M888 68h0 M1025 83h0 M951 110h0 M465 91h0 M255 26h0 M643 101h0"/>
+    <circle cx="825" cy="153" r="91" fill="url(#sun)"/>
+    <path fill="#d9758b" d="M695 151h86l-60 3z M879 135h127l-106 4z M788 169h156l-77 5z"/>
+    <path fill="#66437b" d="M450 219l138-84 47 24 33-10 61 36 24-5 69 31 80-54 21 6 80-62 77 28v119H450z"/>
+    <path fill="#372e65" d="M396 240l180-79 95 46 53-13 90 35 118-40 39-34 15 6 94-70v156H396z"/>
+    <path fill="url(#lake)" d="M477 228h603v92H477z"/>
+    <path stroke="#ffb094" stroke-linecap="round" stroke-width="3" d="M770 230h115m-94 5h62m-46 6h69m-97 7h52m9 0h12m-57 8h62m-44 8h22m-54 9h38m9 0h19m-45 12h55m-42 15h13"/>
+    <path fill="#1e1c45" d="M1080 150l-61 37-39 8-55 31-44 5 112 7-46 16 133 17zM315 245L551 188 46 17 27-5 103 28 36 6-164 14-260-2z"/>
+    <path fill="#101431" d="M0 211l201 23 132-4 111 21 59-8 193 24-77 8 149 45H0zM1080 245l-74 13-51 23-51 6-73 33h249z"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="60" y="157" font-size="124" font-weight="bold" letter-spacing="-6" fill="#fffaf5">Kiruka<tspan fill="#ffab91">.</tspan></text>
+      <text x="67" y="210" font-size="32" fill="#eeeaff">Android · Otomasi WhatsApp</text>
+    </g>
   </g>
-  <rect x=".5" y=".5" width="959" height="259" rx="21.5" fill="none" stroke="#a78bfa" stroke-opacity=".35"/>
 </svg>
