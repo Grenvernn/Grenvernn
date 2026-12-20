@@ -1,0 +1,63 @@
+name: Statistik profil
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/stats.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-stats
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Perbarui angka dan grafik kontribusi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='query {
+            user(login: "Grenvernn") {
+              repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
+              followers { totalCount }
+              contributionsCollection {
+                contributionCalendar { weeks { contributionDays { contributionCount date } } }
+              }
+            }
+          }' > "$RUNNER_TEMP/profile.json"
+          gh api --paginate --slurp repos/Grenvernn/PureWave/releases > "$RUNNER_TEMP/releases.json"
+          python3 - <<'PY'
+          import json, os, pathlib
+          temp = pathlib.Path(os.environ['RUNNER_TEMP'])
+          user = json.loads((temp / 'profile.json').read_text())['data']['user']
+          weeks = user['contributionsCollection']['contributionCalendar']['weeks']
+          days = [day for week in weeks for day in week['contributionDays']][-30:]
+          counts = [day['contributionCount'] for day in days]
+          pages = json.loads((temp / 'releases.json').read_text())
+          downloads = sum(asset['download_count'] for page in pages for release in page
+                          if not release['draft'] for asset in release['assets']
+                          if asset['name'].endswith('.apk'))
+          stats = [(sum(counts), 'Kontribusi · 30 hari'), (user['repositories']['totalCount'], 'Repo publik'),
+                   (user['followers']['totalCount'], 'Pengikut'), (downloads, 'Unduhan APK PureWave')]
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260">',
+                 '<rect width="840" height="260" rx="18" fill="#151832"/>',
+                 '<g font-family="Arial,sans-serif" fill="#eeeaff" text-anchor="middle">']
+          for i, (value, label) in enumerate(stats):
+              x = 105 + 210*i
+              svg.append(f'<text x="{x}" y="57" font-size="38" font-weight="bold">{value}</text>')
+              svg.append(f'<text x="{x}" y="86" font-size="17">{label}</text>')
+          for i, n in enumerate(counts):
+              h = max(3, round(n * 89 / max(1, max(counts))))
+              color = '#ffaf91' if n == max(counts) and n else '#a595ea' if n else '#52587c'
+              svg.append(f'<rect x="{30+26*i}" y="{205-h}" width="20" height="{h}" rx="3" fill="{color}"><title>{days[i]["date"]} · {n}</title></rect>')
+          svg.append(f'<text x="420" y="239" font-size="17">Kontribusi harian · {days[0]["date"]} – {days[-1]["date"]}</text></g></svg>')
+          pathlib.Path('assets/stats.svg').write_text('\n'.join(svg) + '\n')
+          PY
+          git add assets/stats.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Perbarui statistik profil"
+            git push
+          fi
