@@ -1,39 +1,33 @@
-<p align="center">
-  <img src="assets/kiruka-banner.svg" width="960" alt="Kiruka · Pengembangan Android dan otomasi WhatsApp">
-</p>
+![Kiruka — Android dan otomasi WhatsApp](assets/kiruka-banner.svg)
 
-<p align="center">
-  <a href="#purewave">PureWave</a> ·
-  <a href="#proyek-lain">Proyek lain</a> ·
-  <a href="https://github.com/Grenvernn?tab=repositories">Semua repositori</a>
-</p>
-
-Saya mengembangkan aplikasi Android dengan Kotlin dan Jetpack Compose, dari pemutar media offline hingga penerjemah teks di layar. Saya juga membangun otomasi WhatsApp dengan Node.js dan Flutter.
+Saya mengembangkan aplikasi Android dengan **Kotlin** dan **Jetpack Compose**. Saya juga menggunakan **Node.js** untuk mengotomatiskan pembuatan APK lewat WhatsApp.
 
 ## PureWave
 
-<img align="right" src="https://raw.githubusercontent.com/Grenvernn/PureWave/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="64" height="64" alt="Ikon PureWave">
+<img align="right" src="https://raw.githubusercontent.com/Grenvernn/PureWave/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="56" height="56" alt="Ikon PureWave">
 
-**Pemutar musik dan video offline untuk Android.** PureWave menyatukan koleksi media lokal, daftar putar, dan lirik tersinkron. Pemutaran bisa dilanjutkan dari posisi terakhir, tanpa akun.
+**Pemutar musik dan video offline untuk Android**
 
-`Kotlin` · `Jetpack Compose` · `Media3 / ExoPlayer`
+PureWave memutar koleksi lokal tanpa akun atau koneksi internet. Pengguna bisa menyusun daftar putar, mengikuti lirik yang tersinkron dengan lagu, dan melanjutkan pemutaran dari posisi terakhir.
 
-[Lihat kode sumber](https://github.com/Grenvernn/PureWave) · [Unduh rilis terbaru](https://github.com/Grenvernn/PureWave/releases/latest)
+`Kotlin` `Jetpack Compose` `Media3`
+
+**[Unduh APK ↗](https://github.com/Grenvernn/PureWave/releases/latest)**　·　[Kode sumber](https://github.com/Grenvernn/PureWave)
 
 ## Proyek lain
 
-### GameTrans
+### [GameTrans ↗](https://github.com/Grenvernn/Translator)
 
-Penerjemah dialog game ke bahasa Indonesia. Pemain dapat menerjemahkan teks dari tombol melayang tanpa keluar dari game. Pengenalan teks berjalan langsung di perangkat.
+Satu ketukan pada tombol melayang menampilkan terjemahan dialog game dalam bahasa Indonesia. GameTrans mengenali teks langsung di perangkat tanpa perlu beralih aplikasi.
 
-`Kotlin` · `Jetpack Compose` · `Google ML Kit` · `MediaProjection`
+`Kotlin` `Google ML Kit` `MediaProjection`
 
-[Lihat repositori GameTrans](https://github.com/Grenvernn/Translator)
+### [Web-to-APK ↗](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp)
 
-### Web-to-APK
+Kirim URL, nama aplikasi, dan ikon pilihan lewat WhatsApp. Bot membangun aplikasi Android dengan Flutter WebView dan mengirimkan APK ke percakapan yang sama.
 
-Bot WhatsApp yang membuat APK dari tautan web dan mengirimkan hasilnya ke chat. Aplikasi yang dihasilkan membuka situs lewat Flutter WebView dan mendukung ikon kustom.
+`JavaScript` `Node.js` `Baileys` `Flutter`
 
-`JavaScript` · `Node.js` · `Baileys` · `Flutter`
+---
 
-[Lihat repositori Web-to-APK](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp)
+[Semua repositori @Grenvernn →](https://github.com/Grenvernn?tab=repositories)
