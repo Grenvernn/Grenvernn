@@ -2,6 +2,10 @@
 
 Saya mengembangkan aplikasi Android dengan **Kotlin** dan **Jetpack Compose**. Saya juga menggunakan **Node.js** untuk mengotomatiskan pembuatan APK lewat WhatsApp.
 
+## Statistik GitHub
+
+[![Kontribusi harian selama 30 hari, repositori publik, pengikut, dan total unduhan APK PureWave](assets/stats.svg)](https://github.com/Grenvernn/Grenvernn/actions/workflows/stats.yml)
+
 ## PureWave
 
 <img align="right" src="https://raw.githubusercontent.com/Grenvernn/PureWave/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="56" height="56" alt="Ikon PureWave">
