@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="540" height="360">
+  <title>Terjemahan dialog di GameTrans</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#143954"/><stop offset=".7" stop-color="#5bb9ac"/><stop offset="1" stop-color="#f8dfa3"/></linearGradient>
+    <clipPath id="frame"><rect width="180" height="120" rx="12"/></clipPath>
+    <path id="pine" d="M0 0l-6 13h3l-7 12h5l-9 15h28L5 25h5L3 13h3z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="180" height="120" fill="url(#sky)"/>
+    <circle cx="147" cy="28" r="12" fill="#fff2cd"/>
+    <path fill="#badfd4" d="M7 37h28v2H7zM132 34h28v3h-28zM146 40h34v2h-34z"/>
+    <path fill="#f8ebcf" d="M26 14h2v6h-2zm-2 2h6v2h-6zM120 12h2v2h-2zM158 57h2v2h-2zM10 53h2v2h-2z"/>
+    <path fill="#357c7e" d="M0 65l20-14 18 17 45-22 22 25 16-6 18 12 41-32v75H0z"/>
+    <path fill="#185360" d="M0 74l23-11 45 39 46-14 14 3 52-23v52H0z"/>
+    <g fill="#102e3c">
+      <path d="M0 89l66 19 47 3 67-24v33H0z"/>
+      <use href="#pine" transform="translate(6 44) scale(1.5)"/><use href="#pine" transform="translate(24 67)"/><use href="#pine" transform="translate(39 81) scale(.7)"/>
+      <use href="#pine" transform="translate(179 38) scale(1.6)"/><use href="#pine" transform="translate(162 64)"/><use href="#pine" transform="translate(147 79) scale(.7)"/>
+    </g>
+    <path d="M89 47h43l7 7v32l-7 7h-4v10l-16-10H89l-7-7V54z" fill="#163947" stroke="#102e3c" stroke-width="3"/>
+    <path d="M108 82l9-23h4l9 23m-18-8h14" fill="none" stroke="#98f5d6" stroke-width="4"/>
+    <path d="M48 21h47l7 7v35l-7 7H70L55 81V70h-7l-7-7V28z" fill="#c0fae6" stroke="#133747" stroke-width="3"/>
+    <path d="M55 39h33M71 31v8M61 40q6 16 24 20M81 40q-6 16-24 20" stroke="#174752" fill="none" stroke-width="4"/>
+  </g>
+</svg>

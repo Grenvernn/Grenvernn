@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="540" height="360">
+  <title>Dari situs web ke aplikasi Android</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#313263"/><stop offset="1" stop-color="#7e76b1"/></linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".8" fill="#d4ccf6" opacity=".4"/></pattern>
+    <g id="page">
+      <path fill="#7964bd" d="M0 0h46v21H0z"/>
+      <circle cx="34" cy="7" r="4" fill="#ffe6af"/>
+      <path d="M0 18L12 6l14 13 6-6 14 8H0z" fill="#c6c6fb"/>
+      <path d="M0 27h30m-30 6h43m-43 6h23" stroke="#8782b9" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="180" height="120" rx="12" fill="url(#bg)"/>
+  <rect width="180" height="120" rx="12" fill="url(#grid)"/>
+  <g stroke="#201f45" stroke-width="3">
+    <rect x="14" y="27" width="72" height="62" rx="6" fill="#f1ebfb"/>
+    <path d="M15 40h70"/>
+    <rect x="116" y="16" width="48" height="88" rx="9" fill="#252344"/>
+  </g>
+  <path d="M21 33h3m3 0h3m3 0h3" stroke="#635395" stroke-width="3"/>
+  <use href="#page" transform="translate(23 48) scale(1.16 .84)"/>
+  <rect x="120" y="24" width="40" height="69" rx="4" fill="#f1ebfb"/>
+  <path d="M134 98h12" stroke="#d8ccff" stroke-width="2.5" stroke-linecap="round"/>
+  <use href="#page" transform="translate(124 34) scale(.7 .95)"/>
+  <path d="M124 81h19" stroke="#7964bd" stroke-width="5"/>
+  <path d="M76 53h20V42l18 18-18 18V67H76z" fill="#ffb48e" stroke="#27254a" stroke-width="3" stroke-linejoin="round"/>
+</svg>

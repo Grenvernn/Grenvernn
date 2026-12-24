@@ -8,34 +8,52 @@
 <p align="center">
   <a href="https://porto-snowy-sigma.vercel.app/"><strong>Portofolio</strong></a> ·
   <a href="https://cinxxx.vercel.app/">Komorebi</a> ·
-  <a href="https://github.com/Grenvernn?tab=repositories">Semua repo</a>
+  <a href="https://github.com/Grenvernn?tab=repositories">Repositori</a>
 </p>
 
-Saya mengembangkan aplikasi Android dengan **Kotlin** dan **Jetpack Compose**. Dengan **JavaScript** dan **Canvas 2D**, saya juga membuat [Komorebi](https://github.com/Grenvernn/cinxxx), pulau pixel art yang jadi latar profil ini. Di sana kamu bisa menanam pohon, membangun jalan, dan mengganti musim.
+Saya Kiruka, pengembang Android dengan fokus pada pemutaran media dan pengenalan teks di perangkat. Di luar Android, saya membangun bot WhatsApp dan editor pixel art untuk web.
 
-## Aplikasi Android
+## Proyek pilihan
 
-<img align="right" width="48" height="48" src="https://raw.githubusercontent.com/Grenvernn/PureWave/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="">
+<a href="https://github.com/Grenvernn/PureWave"><img align="right" width="23%" src="assets/purewave.svg" alt="Repositori PureWave"></a>
 
 ### PureWave
 
-Putar musik dan video dari koleksi lokal secara offline. Ketuk satu baris lirik untuk langsung mendengar bagian lagu itu, atau lanjutkan antrean terakhir saat membuka aplikasi lagi.
+<sub>Kotlin · Jetpack Compose · Media3</sub>
 
-**[Unduh APK](https://github.com/Grenvernn/PureWave/releases/latest)** · [Kode sumber](https://github.com/Grenvernn/PureWave) · Android 7.0+
+Pemutar musik dan video offline untuk Android 7.0 ke atas. Ketuk satu baris lirik untuk memutar bagian lagu yang sesuai, atau lanjutkan antrean terakhir saat membuka aplikasi kembali.
 
-<img align="right" width="48" height="48" src="assets/gametrans.svg" alt="">
+**[Unduh APK](https://github.com/Grenvernn/PureWave/releases/latest)** · [Kode sumber](https://github.com/Grenvernn/PureWave) · [Arsitektur](https://github.com/Grenvernn/PureWave/blob/main/docs/ARCHITECTURE.md)
+
+<a href="https://github.com/Grenvernn/Translator"><img align="right" width="23%" src="assets/translations.svg" alt="Repositori GameTrans"></a>
 
 ### GameTrans
 
-Terjemahkan dialog game dari bahasa Jepang, Inggris, Mandarin, atau Korea ke bahasa Indonesia. Ketuk gelembung di layar untuk menampilkan terjemahan di atas teks asli atau sebagai subtitle.
+<sub>Kotlin · ML Kit · MediaProjection</sub>
 
-**[Pilih APK](https://github.com/Grenvernn/Translator#unduh-dan-pasang)** · [Kode sumber](https://github.com/Grenvernn/Translator) · Android 8.0+
+GameTrans menerjemahkan dialog game dari bahasa Jepang, Inggris, Mandarin, dan Korea ke bahasa Indonesia. Hasilnya tampil langsung di layar permainan pada Android 8.0 ke atas.
 
-## Web-to-APK
+**[Pilih APK](https://github.com/Grenvernn/Translator#unduh-dan-pasang)** · [Kode sumber](https://github.com/Grenvernn/Translator) · [Cara kerja](https://github.com/Grenvernn/Translator#cara-kerja-terjemahan)
 
-Kirim URL dan nama aplikasi lewat WhatsApp. Bot **Node.js** ini membuat aplikasi Android berbasis **Flutter WebView** dan mengirimkan APK ke chat yang sama.
+<a href="https://github.com/Grenvernn/cinxxx"><img align="right" width="23%" src="assets/komorebi-autumn.png" alt="Repositori Komorebi"></a>
 
-[**Panduan bot**](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp#readme) · [Kode sumber](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp)
+### Komorebi
+
+<sub>JavaScript · Canvas 2D</sub>
+
+Editor pulau pixel art berbasis web yang saya gunakan untuk membuat banner profil ini. Ubah kontur tanah, tata bangunan, lalu ekspor hasilnya sebagai PNG atau simpan proyek dalam format JSON.
+
+**[Buka demo](https://cinxxx.vercel.app/)** · [Kode sumber](https://github.com/Grenvernn/cinxxx) · [Kontrol](https://github.com/Grenvernn/cinxxx#kontrol)
+
+<a href="https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp"><img align="right" width="23%" src="assets/web-to-apk.svg" alt="Repositori Web-to-APK"></a>
+
+### Web-to-APK
+
+<sub>Node.js · Baileys · Flutter</sub>
+
+Bot WhatsApp yang mengubah URL menjadi aplikasi Android berbasis Flutter WebView. Bot memproses permintaan satu per satu dan mengirimkan APK langsung ke percakapan asal.
+
+**[Panduan](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp#readme)** · [Kode sumber](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp) · [Antrean](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp/blob/main/src/queue.js)
 
 ## Aktivitas GitHub
 
