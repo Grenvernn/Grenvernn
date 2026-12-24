@@ -1,37 +1,49 @@
-![Kiruka — Android dan otomasi WhatsApp](assets/kiruka-banner.svg)
+<a href="https://cinxxx.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/night.png">
+    <img src="assets/day.png" width="1200" alt="Kiruka · Android, web, dan otomasi. Buka pulau Komorebi.">
+  </picture>
+</a>
 
-Saya mengembangkan aplikasi Android dengan **Kotlin** dan **Jetpack Compose**. Saya juga menggunakan **Node.js** untuk mengotomatiskan pembuatan APK lewat WhatsApp.
+<p align="center">
+  <a href="https://porto-snowy-sigma.vercel.app/"><strong>Portofolio</strong></a> ·
+  <a href="https://cinxxx.vercel.app/">Komorebi</a> ·
+  <a href="https://github.com/Grenvernn?tab=repositories">Semua repo</a>
+</p>
 
-## Statistik GitHub
+Saya mengembangkan aplikasi Android dengan **Kotlin** dan **Jetpack Compose**. Dengan **JavaScript** dan **Canvas 2D**, saya juga membuat [Komorebi](https://github.com/Grenvernn/cinxxx), pulau pixel art yang jadi latar profil ini. Di sana kamu bisa menanam pohon, membangun jalan, dan mengganti musim.
 
-[![Kontribusi harian selama 30 hari, repositori publik, pengikut, dan total unduhan APK PureWave](assets/stats.svg)](https://github.com/Grenvernn/Grenvernn/actions/workflows/stats.yml)
+## Aplikasi Android
 
-## PureWave
+<img align="right" width="48" height="48" src="https://raw.githubusercontent.com/Grenvernn/PureWave/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="">
 
-<img align="right" src="https://raw.githubusercontent.com/Grenvernn/PureWave/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="56" height="56" alt="Ikon PureWave">
+### PureWave
 
-**Pemutar musik dan video offline untuk Android**
+Putar musik dan video dari koleksi lokal secara offline. Ketuk satu baris lirik untuk langsung mendengar bagian lagu itu, atau lanjutkan antrean terakhir saat membuka aplikasi lagi.
 
-PureWave memutar koleksi lokal tanpa akun atau koneksi internet. Pengguna bisa menyusun daftar putar, mengikuti lirik yang tersinkron dengan lagu, dan melanjutkan pemutaran dari posisi terakhir.
+**[Unduh APK](https://github.com/Grenvernn/PureWave/releases/latest)** · [Kode sumber](https://github.com/Grenvernn/PureWave) · Android 7.0+
 
-`Kotlin` `Jetpack Compose` `Media3`
+<img align="right" width="48" height="48" src="assets/gametrans.svg" alt="">
 
-**[Unduh APK ↗](https://github.com/Grenvernn/PureWave/releases/latest)**　·　[Kode sumber](https://github.com/Grenvernn/PureWave)
+### GameTrans
 
-## Proyek lain
+Terjemahkan dialog game dari bahasa Jepang, Inggris, Mandarin, atau Korea ke bahasa Indonesia. Ketuk gelembung di layar untuk menampilkan terjemahan di atas teks asli atau sebagai subtitle.
 
-### [GameTrans ↗](https://github.com/Grenvernn/Translator)
+**[Pilih APK](https://github.com/Grenvernn/Translator#unduh-dan-pasang)** · [Kode sumber](https://github.com/Grenvernn/Translator) · Android 8.0+
 
-Satu ketukan pada tombol melayang menampilkan terjemahan dialog game dalam bahasa Indonesia. GameTrans mengenali teks langsung di perangkat tanpa perlu beralih aplikasi.
+## Web-to-APK
 
-`Kotlin` `Google ML Kit` `MediaProjection`
+Kirim URL dan nama aplikasi lewat WhatsApp. Bot **Node.js** ini membuat aplikasi Android berbasis **Flutter WebView** dan mengirimkan APK ke chat yang sama.
 
-### [Web-to-APK ↗](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp)
+[**Panduan bot**](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp#readme) · [Kode sumber](https://github.com/Grenvernn/Convert-web-to-apk-via-bot-whatsapp)
 
-Kirim URL, nama aplikasi, dan ikon pilihan lewat WhatsApp. Bot membangun aplikasi Android dengan Flutter WebView dan mengirimkan APK ke percakapan yang sama.
+## Aktivitas GitHub
 
-`JavaScript` `Node.js` `Baileys` `Flutter`
+<a href="https://github.com/Grenvernn/Grenvernn/actions/workflows/stats.yml">
+  <picture>
+    <source media="(max-width: 540px)" srcset="assets/stats-mobile.svg">
+    <img src="assets/stats.svg" width="1200" alt="Kontribusi GitHub selama 30 hari, repositori publik, pengikut, dan unduhan APK PureWave serta GameTrans.">
+  </picture>
+</a>
 
----
-
-[Semua repositori @Grenvernn →](https://github.com/Grenvernn?tab=repositories)
+<sub>Grafik diperbarui setiap hari. Unduhan APK dihitung dari seluruh rilis publik masing-masing aplikasi.</sub>

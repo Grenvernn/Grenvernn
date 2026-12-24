@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="96" height="96" fill="none" stroke-linecap="round">
+  <title>GameTrans</title>
+  <!-- Android adaptive icon from Grenvernn/Translator, res/drawable/ic_launcher_*.xml -->
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="15" y1="15" x2="92" y2="94">
+      <stop stop-color="#24544C"/>
+      <stop offset="1" stop-color="#0C1418"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="72" height="72" rx="16" fill="url(#bg)"/>
+  <path d="M30,42V35Q30,31 34,31H41M67,77H74Q78,77 78,73V66" stroke="#A7EFDB" stroke-width="2.5" />
+  <path fill="#429A88" d="M56,48H66Q74,48 74,56V62Q74,70 66,70H65V75L58,70H56Q48,70 48,62V56Q48,48 56,48Z" />
+  <path d="M65,56H68M60,62H68" stroke="#102822" stroke-width="2" />
+  <path fill="#B6F3E3" d="M42,36H57Q65,36 65,44V53Q65,61 57,61H48L41,66V61Q34,60 34,53V44Q34,36 42,36Z" />
+  <path d="M42,45H57M42,52H53" stroke="#173E36" stroke-width="2.7" />
+</svg>
